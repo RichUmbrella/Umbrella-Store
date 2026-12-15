@@ -28,4 +28,4 @@ The source code for this release was lost and is not in this repository. Only th
 
 ## License
 
-See [LICENSE](LICENSE).
+GPL-3.0-or-later. See [LICENSE](LICENSE).
