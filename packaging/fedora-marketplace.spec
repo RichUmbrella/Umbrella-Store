@@ -16,6 +16,8 @@ BuildRequires:  cmake(Qt6Concurrent)
 BuildRequires:  cmake(Qt6Xml)
 BuildRequires:  cmake(KF6I18n)
 BuildRequires:  cmake(KF6ColorScheme)
+BuildRequires:  cmake(KF6Config)
+BuildRequires:  cmake(KF6GuiAddons)
 BuildRequires:  pkgconfig(zlib)
 BuildRequires:  pkgconfig(gio-unix-2.0)
 BuildRequires:  flatpak-libs
