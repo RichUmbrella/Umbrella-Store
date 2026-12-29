@@ -25,6 +25,8 @@ BuildRequires:  dbus-daemon
 BuildRequires:  desktop-file-utils
 BuildRequires:  appstream
 BuildRequires:  kf6-kirigami
+BuildRequires:  kf6-kcmutils
+BuildRequires:  kf6-kitemmodels
 BuildRequires:  kf6-knewstuff
 BuildRequires:  kf6-qqc2-desktop-style
 BuildRequires:  qt6-qtsvg
@@ -40,6 +42,8 @@ Requires:       flatpak
 Requires:       fwupd
 Requires:       curl
 Requires:       kf6-kirigami
+Requires:       kf6-kcmutils
+Requires:       kf6-kitemmodels
 Requires:       kf6-knewstuff
 Requires:       kf6-qqc2-desktop-style
 Requires:       qt6-qtdeclarative
