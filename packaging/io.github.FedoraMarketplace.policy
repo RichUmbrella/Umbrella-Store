@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+"https://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Umbrella Store</vendor>
+  <icon_name>io.github.FedoraMarketplace.Blue</icon_name>
+  <action id="io.github.FedoraMarketplace.install-repository-rpm">
+    <description>Install an RPM with Umbrella Store</description>
+    <message>Authentication is required to install an RPM with Umbrella Store</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

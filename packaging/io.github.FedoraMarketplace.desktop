@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Umbrella Store
+GenericName=Software Manager
+Comment=Find, install, and update software on Fedora with KDE Plasma or GNOME
+Icon=io.github.FedoraMarketplace.Blue
+StartupWMClass=io.github.FedoraMarketplace
+Exec=fedora-marketplace %U
+Terminal=false
+Categories=System;Qt;KDE;
+MimeType=application/x-rpm;application/vnd.flatpak;application/vnd.flatpak.ref;x-scheme-handler/appstream;
+Keywords=Software;Packages;Apps;RPM;Flatpak;Updates;
+StartupNotify=true

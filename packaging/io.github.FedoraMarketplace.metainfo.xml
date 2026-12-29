@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.FedoraMarketplace</id>
+  <name>Umbrella Store</name>
+  <summary>Find, install, and update software on Fedora with KDE Plasma or GNOME</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.fedoramarketplace"><name>Umbrella Store contributors</name></developer>
+  <description>
+    <p>Browse configured RPM repositories and Flatpak remotes, compare app variants, and manage software updates from a native desktop interface.</p>
+    <p>Review cached evidence about package verification, publisher identity, and confinement before installing software.</p>
+  </description>
+  <url type="homepage">https://github.com/RichUmbrella/Umbrella-Store</url>
+  <url type="bugtracker">https://github.com/RichUmbrella/Umbrella-Store/issues</url>
+  <launchable type="desktop-id">io.github.FedoraMarketplace.desktop</launchable>
+  <provides><binary>fedora-marketplace</binary></provides>
+  <releases>
+    <release version="0.1.26" date="2026-11-30">
+      <description><p>Improve keyboard navigation and package reviews, find Emulators under Games, and request desktop authentication when needed.</p></description>
+    </release>
+    <release version="0.1.25" date="2026-11-29">
+      <description><p>Keep portable apps such as Sober visible when their only desktop-specific metadata is a category tag.</p></description>
+    </release>
+    <release version="0.1.24" date="2026-11-29">
+      <description><p>See the highest trust rating for each app and compare package variants in trust order.</p></description>
+    </release>
+    <release version="0.1.23" date="2026-11-29">
+      <description><p>Keep your place in Browse categories, review long package details in small windows, and see clearer source and offline update controls.</p></description>
+    </release>
+    <release version="0.1.22" date="2026-11-29">
+      <description><p>Fix the sidebar scrollbar in small windows and recognize GNOME-specific third-party apps and packages.</p></description>
+    </release>
+    <release version="0.1.21" date="2026-11-29">
+      <description><p>Browse categories and subcategories, see more relevant desktop apps and icons, and filter the redesigned Activity history by outcome.</p></description>
+    </release>
+    <release version="0.1.20" date="2026-11-29">
+      <description><p>Find recent installs, updates, removals, and downloads in Activity, and detect GNOME more reliably.</p></description>
+    </release>
+    <release version="0.1.19" date="2026-11-29">
+      <description><p>Find more icons and screenshots and filter desktop-specific packages for the current KDE Plasma or GNOME session.</p></description>
+    </release>
+    <release version="0.1.18" date="2026-11-29">
+      <description><p>See catalog health and retry failed sources, download individual GitHub release files, and distinguish Fedora offline updates from app and firmware updates.</p></description>
+    </release>
+    <release version="0.1.17" date="2026-11-29">
+      <description><p>Keep your place while catalogs refresh and when returning to a tab.</p></description>
+    </release>
+    <release version="0.1.16" date="2026-11-29">
+      <description>
+        <p>Trust shields now reflect each package’s provenance, signature checks, and available permission evidence.</p>
+      </description>
+    </release>
+    <release version="0.1.15" date="2026-11-29">
+      <description><p>Include featured Snap Store apps and Snap search results in Browse whenever the source is enabled.</p></description>
+    </release>
+    <release version="0.1.14" date="2026-11-29">
+      <description><p>Position the scrollbar correctly on app details in Plasma.</p></description>
+    </release>
+    <release version="0.1.13" date="2026-11-29">
+      <description><p>Give Plasma add-on category icons more room and align them consistently.</p></description>
+    </release>
+    <release version="0.1.12" date="2026-11-29">
+      <description><p>Keep Browse and Installed filters separate. Search grouped sources, see incomplete update checks, and open KDE add-on catalogs from a dedicated page.</p></description>
+    </release>
+    <release version="0.1.11" date="2026-11-29">
+      <description>
+        <p>See which apps open packages and links in Settings. Review RPM verification and GitHub release files in clearer layouts.</p>
+      </description>
+    </release>
+    <release version="0.1.10" date="2026-11-29"/><release version="0.1.9" date="2026-11-29"/><release version="0.1.8" date="2026-11-29"/><release version="0.1.7" date="2026-11-29"/><release version="0.1.6" date="2026-11-29"/><release version="0.1.5" date="2026-11-29"/><release version="0.1.4" date="2026-11-29"/><release version="0.1.3" date="2026-11-29"/><release version="0.1.2" date="2026-11-29"/><release version="0.1.1" date="2026-11-29"/><release version="0.1.0" date="2026-11-29"/></releases>
+  <content_rating type="oars-1.1"/>
+</component>

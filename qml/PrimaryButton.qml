@@ -1,0 +1,3 @@
+StoreButton {
+    appearance: "primary"
+}
